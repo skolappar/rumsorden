@@ -118,3 +118,6 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 
 /* Skolappar's Kotten sits in the top-left corner: on a narrow screen the start screen begins below its 80 × 80 px */
 @media (max-width:600px){.startinre{padding-top:72px}}
+/* On a phone the sound button stays on the HUD's line instead of wrapping below it */
+/* and the play area below the HUD gets the whole width back (only the top 80 px are Kotten's) */
+@media (max-width:440px){#hud{flex-wrap:nowrap;gap:6px;padding-right:8px;min-height:80px}#prickar{gap:4px}#prickar i{width:10px;height:10px}#spel{padding-left:12px}}
